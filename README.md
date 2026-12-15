@@ -42,46 +42,39 @@ Frontend Development
 
 ---
 
-🚀 Featured Projects
 
-1. University Management Website
+## 🚀 Featured Projects
 
+### 🎓 University Management Website
 A centralized university management platform built using WordPress and Elementor Pro.
 
-Technologies: WordPress, Elementor Pro
+**Technologies:** WordPress, Elementor Pro
 
-2. SEO-Friendly Agency Website
+### 🌐 SEO-Friendly Agency Website
+A modern, responsive, and SEO-friendly agency website.
 
-A modern, responsive, and SEO-friendly agency website designed for performance and user experience.
+**Technologies:** Next.js, HTML, Tailwind CSS
 
-Technologies: Next.js, HTML, Tailwind CSS
-
-3. Full Stack News Website
-
+### 📰 Full Stack News Website
 A modern news platform built with Next.js, Prisma, and MySQL.
 
-Technologies: Next.js, Prisma, MySQL
+**Technologies:** Next.js, Prisma, MySQL
 
-4. E-commerce Website
+### 🛒 E-commerce Website
+A full-stack e-commerce application with modern UI and functionality.
 
-A full-stack e-commerce application focused on modern UI and application functionality.
+**Technologies:** React.js, Next.js
 
-Technologies: React.js, Next.js, Database
+### ✍️ React Blog Application
+A blog platform developed using React with reusable components.
 
-5. React Blog Application
+**Technologies:** React.js, JavaScript
 
-A blog platform developed using React with a focus on reusable components and clean UI.
+### 💻 LeetCode Problem Solving
+Practicing data structures and algorithms.
 
-Technologies: React.js, JavaScript
-
-6. LeetCode Problem Solving
-
-Practicing data structures and algorithms to improve problem-solving skills.
-
-Topics: Arrays, Strings, Two Pointers, Stack, Dynamic Programming
-
+**Topics:** Arrays, Strings, Two Pointers, Stack, Dynamic Programming
 ---
-
 📊 GitHub Statistics
 
 <div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=nayansaha99&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" /><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nayansaha99&layout=compact&theme=tokyonight&hide_border=true" /><img width="70%" src="https://streak-stats.demolab.com?user=nayansaha99&theme=tokyonight&hide_border=true" /></div>---
